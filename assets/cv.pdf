@@ -1,60 +1,74 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Length 473 >>
-stream
-BT
-/F1 13 Tf
-1 0 0 1 62 742 Tm
-16 TL
-(CV PLACEHOLDER - TO BE REPLACED) Tj
-T*
-() Tj
-T*
-(This file is a temporary placeholder so that the) Tj
-T*
-('View CV' button on the homepage does not return a 404.) Tj
-T*
-() Tj
-T*
-(Replace it with your real CV:) Tj
-T*
-(  1. Put your PDF at  assets/cv.pdf  \(keep the file name\)) Tj
-T*
-(  2. Upload the whole 'assets' folder together with index.html) Tj
-T*
-() Tj
-T*
-(Site owner: XU TIANTING) Tj
-T*
-() Tj
-T*
-(Updated: 2026-12-11) Tj
-T*
-ET
-endstream
+<<
+/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+>>
+endobj
+6 0 obj
+<<
+/Author (anonymous) /CreationDate (D:20261211122845+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261211122845+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (CV placeholder - academic homepage) /Trapped /False
+>>
+endobj
+7 0 obj
+<<
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
+>>
+endobj
+8 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 517
+>>
+stream
+Gas2F9omaW&;KZP(%2`8_AbR3h/HSAQP2[kKjG;qf9nHb8K9`KW;dq%K2n&".Zu$9AtF9[ClU&pHoXn3I&M#aOb4$@%Cfp]eL*I\42sq0$O)hH;90AD8^>j-rk'0m%o>\!=dI.f$-h:dAS&m)4W%PtQk2k*I*Q)&#REH"&-mC2>,4.8Ch@'UT^)(00m[b4lsc$N%@Z.JqMFKT.p-'J`O0+N=$_2@K"c?\;!Y]]4DJM<:IDoZ$k=NXaUPh6*?+*f*NU44<?INFZcb1N-GTskAEDc]QDD;4Kq+"O'u[-A=nhP0hrimXJ*4=6/eWG)IV9YSfgR7<HlMFUUhR^MpNWE0q_/P""/GXCq+;<7Dq[$Q+AYq''($t^gh=rSK-KDDH*3q<X7AYk:GaAY=pMW=bgj<#Gj=X!4uY]h[uI4&-_',`m.K";r_H*9?QXk=Ji4bQ*fR8$[g(>tgYJghfsZKP^3bOa:.S#(r3i<<`C5hUN9TIHO#U"JI)<D7,#37Y"L.b*OHnD7~>endstream
 endobj
 xref
-0 6
+0 9
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000241 00000 n 
-0000000765 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000524 00000 n 
+0000000592 00000 n 
+0000000879 00000 n 
+0000000938 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<<
+/ID 
+[<dd430cb89dd42c3e4df228fb5358a08f><dd430cb89dd42c3e4df228fb5358a08f>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
+>>
 startxref
-835
+1545
 %%EOF
